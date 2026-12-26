@@ -151,6 +151,12 @@
   .d-hero{margin:20px 0 0;padding:6px;border:1px solid rgba(160,107,255,.45);background:rgba(9,6,24,.65);box-shadow:inset 0 0 0 1px rgba(4,3,12,.6),0 10px 30px rgba(0,0,0,.35)}
   .d-hero img{display:block;width:100%;height:auto}
   .d-hero figcaption{padding:8px 3px 3px;font-size:11px;font-weight:700;letter-spacing:.1em;line-height:1.65;color:var(--dim)}
+  /* PROFILE main visual: the owner's real Mitsume icon (240×240) in the
+     same precision bezel as the other heroes — held near its natural
+     size and centred on a quiet radial field, never stretched to the
+     column width. The image bytes are unmodified. */
+  .d-hero.d-icon-hero{padding:30px 16px;background:radial-gradient(62% 82% at 50% 46%,rgba(109,40,255,.22),rgba(9,6,24,.65) 78%)}
+  .d-hero.d-icon-hero img{width:min(240px,64vw);height:auto;margin:0 auto}
   /* GAME supplementary real screenshot: one large framed still with a
      caption, placed after the overview / WHY sections */
   .d-shot-lg{margin:26px 0 0;max-width:36em}
@@ -436,6 +442,7 @@
       "title": "サイコロロ",
       "role": "個人開発者 ／ 大阪",
       "catch": "アイデアを、動く体験に変える。",
+      "hero": { "src": "data:image/jpeg;base64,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", "alt": "サイコロロのアイコン「ミツメ」——紫のサイコロキューブの鬼", "w": 240, "h": 240 },
       "body": [
         "業務ではEDIシステムの保守・運用を中心に、既存プログラムの改修、データ調査、資料・手順書の作成まで担当。仕組みを理解し、課題を見つけて改善する仕事をしてきました。",
         "個人では、企画から仕様設計・UI設計・実装・公開までを一人で手がけ、アプリやゲームを実際に触れる形にして公開しています。"
@@ -1869,9 +1876,11 @@
        duplicated in the head */
     /* PROJECTS / GAME main visual: the work's own real screen, in the
        visual slot — no dot hologram for these faces (prepareGamePage
-       leaves the stage home). Other faces get the hologram there. */
-    if ((key2 === 'projects' || key2 === 'game') && it.hero){
-      var hfig = document.createElement('figure'); hfig.className = 'd-hero';
+       leaves the stage home). PROFILE likewise: its main visual is the
+       owner's real Mitsume icon, in the icon-sized bezel. Other faces
+       get the hologram there. */
+    if ((key2 === 'projects' || key2 === 'game' || key2 === 'profile') && it.hero){
+      var hfig = document.createElement('figure'); hfig.className = 'd-hero' + (key2 === 'profile' ? ' d-icon-hero' : '');
       var himg = document.createElement('img');
       himg.src = it.hero.src; himg.alt = it.hero.alt || '';
       if (it.hero.w){ himg.width = it.hero.w; himg.height = it.hero.h; }
@@ -2104,11 +2113,11 @@
     gamePageOpen = true;
     gpRiseActive = true;
     gpRevealCur = 0;
-    if (key2 === 'projects' || key2 === 'game'){
-      // PROJECTS and GAME lead with the work's own real screen (built
-      // into #gpVisual by buildDetailPage): the dot hologram stage
-      // stays in its home slot, dark — it never duplicates the main
-      // visual role
+    if (key2 === 'projects' || key2 === 'game' || key2 === 'profile'){
+      // PROJECTS and GAME lead with the work's own real screen, PROFILE
+      // with the owner's real Mitsume icon (both built into #gpVisual
+      // by buildDetailPage): the dot hologram stage stays in its home
+      // slot, dark — it never duplicates the main visual role
       DotHolo.stop(true);
       dVisual.hidden = true;
     } else {
@@ -2119,7 +2128,7 @@
     gamePage.scrollTop = 0;
     gamePage.classList.add('rising'); // JS-driven clip, behind the canvas, no input yet
     setGamePageReveal(0);
-    if (key2 !== 'projects' && key2 !== 'game') DotHolo.start(key2); // forms while the boundary approaches — ready in view, never a late pop-in
+    if (key2 !== 'projects' && key2 !== 'game' && key2 !== 'profile') DotHolo.start(key2); // forms while the boundary approaches — ready in view, never a late pop-in
   }
   function detachGamePageVisual(){
     dVisual.classList.remove('in-page');
